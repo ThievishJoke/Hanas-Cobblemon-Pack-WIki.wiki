@@ -27,8 +27,29 @@ Move Set: Includes Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, H
 ### Spectreon
 Evolution Method: Level up with 160+ friendship in Soul Sand Valley biome.
 
+Rarity: Ultra-Rare
+Level Range: 18-40
+Spawn Weight: 8.0
+Conditions:
+- Must be able to see the sky.
+- Only spawns in Magical biomes (```#cobblemon:is_magical```).
+- Max Light Level: 0 (Only spawns in complete darkness).
+
+Rarity: Rare
+- Level Range: 20-68
+- Spawn Weight: 1.0
+Conditions:
+- Only spawns in Soul Sand Valley (```minecraft:soul_sand_valley```).
+
 ### Wyveon
 Evolution Method: Level up with 160+ friendship in The End.
+Rarity: Ultra-Rare
+Level Range: 18-40
+Spawn Weight: 8.0
+Conditions:
+- Must be able to see the sky.
+- Spawns in Peak biomes (```#cobblemon:is_peak```).
+- Does NOT spawn in Snowy biomes (```#cobblemon:is_snowy```).
 
 ### Automeon
 Evolution Method: Interact with a Redstone Block while holding a Lever.
