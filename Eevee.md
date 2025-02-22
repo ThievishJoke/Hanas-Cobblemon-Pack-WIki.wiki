@@ -26,7 +26,6 @@ Move Set: Includes Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, H
 
 ### Spectreon
 Evolution Method: Level up with 160+ friendship in Soul Sand Valley biome.
-
 Rarity: Ultra-Rare
 Level Range: 18-40
 Spawn Weight: 8.0
@@ -63,6 +62,12 @@ Conditions:
 
 ### Acideon
 Evolution Method: Level up with Muk in the party at level 24 or higher.
+Rarity: Ultra-Rare
+Level Range: 18-40
+Spawn Weight: 8.0
+Conditions:
+- Must be able to see the sky.
+- Only spawns in Swamp biomes (```#cobblemon:is_swamp```).
 
 ### Champeon
 Evolution Method: Level up while holding a Focus Band at level 36 or higher.
