@@ -1,23 +1,23 @@
 # Eevee
 
 ## Regional Eevee
-Type: Fighting
-Abilities: Run Away, Cute Charm, Hidden: Rattled
-Base Stats:
-HP: 60
-Attack: 55
-Defense: 65
-Special Attack: 40
-Special Defense: 55
-Speed: 55
-Catch Rate: 45
-Gender Ratio: 87.5% Male / 12.5% Female
-Shoulder Mountable: Yes
-Base Experience Yield: 87
-Base Friendship: 50
-Effort Value Yield: 1 Defense
-Experience Group: Medium Fast
-Egg Cycles: 35
+Type: Fighting \
+Abilities: Run Away, Cute Charm, Hidden: Rattled \
+### Base Stats:
+HP: 60 \
+Attack: 55 \
+Defense: 65 \
+Special Attack: 40 \
+Special Defense: 55 \
+Speed: 55 \
+Catch Rate: 45 \
+Gender Ratio: 87.5% Male / 12.5% Female \
+Shoulder Mountable: Yes \
+Base Experience Yield: 87 \
+Base Friendship: 50 \
+Effort Value Yield: 1 Defense \
+Experience Group: Medium Fast \
+Egg Cycles: 35 \
 Egg Group: Field
 
 Move Set: Includes Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors.
