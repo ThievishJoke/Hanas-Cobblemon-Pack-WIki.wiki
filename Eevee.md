@@ -58,7 +58,7 @@ Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Spawns in the overworld (```#cobblemon:is_overworld"```),
-- Needs Iron blocks and redstone torches nearby
+- Needs Iron blocks or redstone torches nearby
 
 ### Acideon
 Evolution Method: Level up with Muk in the party at level 24 or higher. \
@@ -80,6 +80,13 @@ Conditions:
 
 ### Hiveon
 Evolution Method: Level up with Beedrill in the party while holding a Beehive.
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 15.0 \
+Conditions:
+- Must be able to see the sky.
+- Only spawns in Swamp biomes (```#cobblemon:is_overworld```).
+- Needs a Beehive or Bee Nest nearby
 
 ### Minereon
 Evolution Method: Level up in Dripstone Caves while holding an Iron Pickaxe.
