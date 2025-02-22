@@ -71,6 +71,12 @@ Conditions:
 
 ### Champeon
 Evolution Method: Level up while holding a Focus Band at level 36 or higher.
+Rarity: Ultra-Rare
+Level Range: 18-40
+Spawn Weight: 8.0
+Conditions:
+- Must be able to see the sky.
+- Only spawns in Swamp biomes (```minecraft:windswept_savanna```).
 
 ### Hiveon
 Evolution Method: Level up with Beedrill in the party while holding a Beehive.
