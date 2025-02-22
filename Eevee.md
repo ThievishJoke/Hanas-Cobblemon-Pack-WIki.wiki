@@ -136,19 +136,53 @@ Evolution Method: Defeat Vaporeon, Flareon, and Jolteon.
 - Does not naturally spawn.
 
 ### Sereneon
-Evolution Method: Level up with 160+ friendship at level 30 or higher.
+Evolution Method: Level up with 160+ friendship at level 30 or higher. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+Biomes: Cave Biomes (```#cobblemon:is_grassland```)
 
 ### Drakeon
-Evolution Method: Interact with a Dawn Stone.
+Evolution Method: Interact with a Dawn Stone. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+- Must be able to see the sky.
+- Spawns in Spooky biomes (```#cobblemon:is_magical```).
 
 ### Silkeon
-Evolution Method: Trade while holding Silver Powder.
+Evolution Method: Trade while holding Silver Powder. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+- Must be able to see the sky.
+- Spawns in Forest biomes (```#cobblemon:is_forest```).
 
 ### Ireon
-Evolution Method: Trade while holding Metal Coat.
+Evolution Method: Trade while holding Metal Coat. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+- Must be able to see the sky.
+- Spawns in Spooky biomes (```#cobblemon:is_hills```).
 
 ### Ecteon
-Evolution Method: Interact with a Dusk Stone.
+Evolution Method: Interact with a Dusk Stone. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+- Must be able to see the sky.
+- Spawns in Spooky biomes (```#cobblemon:is_spooky```).
 
 ### Quareon
-Evolution Method: Level up in a Cave biome.
+Evolution Method: Level up in a Cave biome. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+Biomes: Cave Biomes (```#cobblemon:is_cave```)
