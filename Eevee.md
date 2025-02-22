@@ -76,26 +76,45 @@ Level Range: 18-40 \
 Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
-- Only spawns in Swamp biomes (```minecraft:windswept_savanna```).
+- Only spawns in (```minecraft:windswept_savanna```).
 
 ### Hiveon
-Evolution Method: Level up with Beedrill in the party while holding a Beehive.
+Evolution Method: Level up with Beedrill in the party while holding a Beehive. \
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 15.0 \
 Conditions:
 - Must be able to see the sky.
-- Only spawns in Swamp biomes (```#cobblemon:is_overworld```).
+- Only spawns in the overworld (```#cobblemon:is_overworld```).
 - Needs a Beehive or Bee Nest nearby
 
 ### Minereon
-Evolution Method: Level up in Dripstone Caves while holding an Iron Pickaxe.
+Evolution Method: Level up in Dripstone Caves while holding an Iron Pickaxe. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
+Conditions:
+- Must be able to see the sky.
+- Only spawns in the overworld (```#cobblemon:is_overworld```).
+- Does NOT spawn in Abyss biomes (```#cobblemon:is_abyss```).
 
 ### Aereon
-Evolution Method: Level up at level 30 or higher in Windswept Hills with a Flying-type move.
+Evolution Method: Level up at level 30 or higher in Windswept Hills with a Flying-type move. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
+Conditions:
+- Must be able to see the sky.
+- Only spawns in these biomes (```minecraft:meadow", "minecraft:windswept_hills```).
 
 ### Eeveeon
-Evolution Method: Level up with 160+ friendship while knowing Last Resort.
+Evolution Method: Level up with 160+ friendship while knowing Last Resort. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 15.0 \
+Conditions:
+- Must be able to see the sky.
+- Only spawns in the overworld (```#cobblemon:is_overworld```).
 
 ### Dungeon
 Evolution Method: Level up in Deep Dark while holding a Lantern.
