@@ -22,7 +22,21 @@ Experience Group: Medium Fast \
 Egg Cycles: 35 \
 Egg Group: Field
 
-Move Set: Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors.
+Move Set: Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors. \
+\
+Rarity: Common \
+Level Range: 5-32 \
+Spawn Weight: 10.0 \
+Conditions:
+- Must be able to see the sky.
+- Spawns in mountain biomes (```#cobblemon:is_mountain"```)
+
+Rarity: Ultra-Rare \
+Level Range: 5-32 \
+Spawn Weight: 10.0 \
+Conditions:
+- Must be able to see the sky.
+- Spawns in the overworld (```#cobblemon:is_island"```)
 
 ## Eeveelutions:
 In addition to the normal eevee evolutions are the following:
