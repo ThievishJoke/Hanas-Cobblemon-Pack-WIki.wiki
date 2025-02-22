@@ -134,6 +134,7 @@ Conditions:
 
 ### Evereon
 Evolution Method: Defeat Vaporeon, Flareon, and Jolteon.
+- Does not naturally spawn.
 
 ### Sereneon
 Evolution Method: Level up with 160+ friendship at level 30 or higher.
