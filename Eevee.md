@@ -70,7 +70,7 @@ Conditions:
 - Only spawns in Swamp biomes (```#cobblemon:is_swamp```).
 
 ### Champeon
-Evolution Method: Level up while holding a Focus Band at level 36 or higher.
+Evolution Method: Level up while holding a Focus Band at level 36 or higher. \
 Rarity: Ultra-Rare
 Level Range: 18-40
 Spawn Weight: 8.0
