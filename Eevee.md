@@ -34,9 +34,9 @@ Conditions:
 - Only spawns in Magical biomes (```#cobblemon:is_magical```).
 - Max Light Level: 0 (Only spawns in complete darkness).
 
-Rarity: Rare
-- Level Range: 20-68
-- Spawn Weight: 1.0
+Rarity: Rare \
+Level Range: 20-68 \
+Spawn Weight: 1.0 \
 Conditions:
 - Only spawns in Soul Sand Valley (```minecraft:soul_sand_valley```).
 
@@ -51,29 +51,29 @@ Conditions:
 - Does NOT spawn in Snowy biomes (```#cobblemon:is_snowy```).
 
 ### Automeon
-Evolution Method: Interact with a Redstone Block while holding a Lever.
-Rarity: Ultra-Rare
-Level Range: 18-40
-Spawn Weight: 8.0
+Evolution Method: Interact with a Redstone Block while holding a Lever. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Spawns in the overworld (```#cobblemon:is_overworld"```),
 - Needs Iron blocks and redstone torches nearby
 
 ### Acideon
-Evolution Method: Level up with Muk in the party at level 24 or higher.
-Rarity: Ultra-Rare
-Level Range: 18-40
-Spawn Weight: 8.0
+Evolution Method: Level up with Muk in the party at level 24 or higher. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Only spawns in Swamp biomes (```#cobblemon:is_swamp```).
 
 ### Champeon
 Evolution Method: Level up while holding a Focus Band at level 36 or higher. \
-Rarity: Ultra-Rare
-Level Range: 18-40
-Spawn Weight: 8.0
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Only spawns in Swamp biomes (```minecraft:windswept_savanna```).
