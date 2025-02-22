@@ -25,6 +25,7 @@ Egg Group: Field
 Move Set: Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors.
 
 ## Eeveelutions:
+In addition to the normal eevee evolutions are the following:
 
 ### Spectreon
 Evolution Method: Level up with 160+ friendship in Soul Sand Valley biome. \
