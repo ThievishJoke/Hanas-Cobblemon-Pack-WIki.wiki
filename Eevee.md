@@ -117,7 +117,20 @@ Conditions:
 - Only spawns in the overworld (```#cobblemon:is_overworld```).
 
 ### Dungeon
-Evolution Method: Level up in Deep Dark while holding a Lantern.
+Evolution Method: Level up in Deep Dark while holding a Lantern. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
+Conditions:
+- Must be able to see the sky.
+- Only spawns in Badland biomes (```#cobblemon:is_badlands```).
+- Max Light Level: 0 (Only spawns in complete darkness).
+
+Rarity: Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
+Conditions:
+- Spawns in Abyss biomes (```#cobblemon:is_abyss```).
 
 ### Evereon
 Evolution Method: Defeat Vaporeon, Flareon, and Jolteon.
