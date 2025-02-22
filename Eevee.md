@@ -124,7 +124,6 @@ Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Only spawns in Badland biomes (```#cobblemon:is_badlands```).
-- Max Light Level: 0 (Only spawns in complete darkness).
 
 Rarity: Rare \
 Level Range: 18-40 \
