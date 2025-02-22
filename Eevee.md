@@ -2,8 +2,8 @@
 
 ## Regional Eevee:
 Type: Fighting \
-Abilities: Run Away, Cute Charm, Hidden: Rattled 
-### Base Stats:
+Abilities: Run Away, Cute Charm, Hidden: Rattled \
+Base Stats: \
 HP: 60 \
 Attack: 55 \
 Defense: 65 \
