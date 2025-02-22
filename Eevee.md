@@ -20,15 +20,15 @@ Experience Group: Medium Fast \
 Egg Cycles: 35 \
 Egg Group: Field
 
-Move Set: Includes Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors.
+Move Set: Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors.
 
 ## Eeveelutions
 
 ### Spectreon
-Evolution Method: Level up with 160+ friendship in Soul Sand Valley biome.
-Rarity: Ultra-Rare
-Level Range: 18-40
-Spawn Weight: 8.0
+Evolution Method: Level up with 160+ friendship in Soul Sand Valley biome. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Only spawns in Magical biomes (```#cobblemon:is_magical```).
@@ -41,10 +41,10 @@ Conditions:
 - Only spawns in Soul Sand Valley (```minecraft:soul_sand_valley```).
 
 ### Wyveon
-Evolution Method: Level up with 160+ friendship in The End.
-Rarity: Ultra-Rare
-Level Range: 18-40
-Spawn Weight: 8.0
+Evolution Method: Level up with 160+ friendships in The End. \
+Rarity: Ultra-Rare \
+Level Range: 18-40 \
+Spawn Weight: 8.0 \
 Conditions:
 - Must be able to see the sky.
 - Spawns in Peak biomes (```#cobblemon:is_peak```).
