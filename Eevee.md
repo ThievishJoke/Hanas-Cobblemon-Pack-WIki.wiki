@@ -1,6 +1,6 @@
 # Eevee
 
-## Regional Eevee
+## Regional Eevee:
 Type: Fighting \
 Abilities: Run Away, Cute Charm, Hidden: Rattled 
 ### Base Stats:
@@ -22,7 +22,7 @@ Egg Group: Field
 
 Move Set: Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors.
 
-## Eeveelutions
+## Eeveelutions:
 
 ### Spectreon
 Evolution Method: Level up with 160+ friendship in Soul Sand Valley biome. \
