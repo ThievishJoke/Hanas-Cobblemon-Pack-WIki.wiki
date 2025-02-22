@@ -53,6 +53,13 @@ Conditions:
 
 ### Automeon
 Evolution Method: Interact with a Redstone Block while holding a Lever.
+Rarity: Ultra-Rare
+Level Range: 18-40
+Spawn Weight: 8.0
+Conditions:
+- Must be able to see the sky.
+- Spawns in the overworld (```#cobblemon:is_overworld"```),
+- Needs Iron blocks and redstone torches nearby
 
 ### Acideon
 Evolution Method: Level up with Muk in the party at level 24 or higher.
