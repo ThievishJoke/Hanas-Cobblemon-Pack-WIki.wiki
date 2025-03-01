@@ -28,7 +28,17 @@ Gender Ratio: 87.5% Male / 12.5% Female \
 Shoulder Mountable: Yes \
 Base Experience Yield: 87 \
 Base Friendship: 50 \
-Effort Value Yield: 1 Defense \
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 1,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  }
+```
 Experience Group: Medium Fast \
 Egg Cycles: 35 \
 Egg Group: Field
