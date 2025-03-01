@@ -104,7 +104,6 @@ Moves:
 	"tutor:toxic"
 ]
 ```
-\
 Rarity: Common \
 Level Range: 5-32 \
 Spawn Weight: 10.0 \
