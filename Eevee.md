@@ -203,3 +203,40 @@ Level Range: 33-52 \
 Spawn Weight: 1.0 \
 Conditions:
 Biomes: Cave Biomes (```#cobblemon:is_cave```)
+
+### Soareon
+Evolution Method: Level up in a peak biome. \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+Biomes: Cave Biomes (```#cobblemon:is_peak```)
+
+### Terreon
+Evolution Method: Level up while holding (```cobblemon:soft_sand```). \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+Biomes: Cave Biomes (```#cobblemon:is_peak```)
+
+### Toxeon
+Evolution Method: Level up while holding (```cobblemon:black_sludge```). \
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+Biomes: Cave Biomes (```#cobblemon:is_peak```)
+
+### Rowdeon
+Evolution Method: Minimum lvl of 30 while at 160 friendship. \
+Type(s): Fighting
+Moves:
+
+
+Spawn Conditions:
+Rarity: Ultra-Rare \
+Level Range: 33-52 \
+Spawn Weight: 1.0 \
+Conditions:
+Biomes: Cave Biomes (```#cobblemon:is_highlands```)
