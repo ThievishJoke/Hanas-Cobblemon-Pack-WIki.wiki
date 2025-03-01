@@ -4,7 +4,7 @@
 
 ### Eevee Mountain
 Type: Fighting \
-Abilities: \
+Abilities:
 ```
 "abilities": [
 	"runaway",
@@ -12,7 +12,7 @@ Abilities: \
 	"h:rattled"
 ]
 ```
-Base Stats: \
+Base Stats:
 ```
 "baseStats": {
 	"hp": 60,
