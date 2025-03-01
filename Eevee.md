@@ -2,7 +2,7 @@
 
 ## Regional Eevee:
 
-### Eevee Mountain
+### **Eevee Regional**
 Type: Fighting \
 Abilities:
 ```
@@ -119,10 +119,10 @@ Conditions:
 - Must be able to see the sky.
 - Spawns in the overworld (```#cobblemon:is_island"```)
 
-## Eeveelutions:
+## **Eeveelutions**:
 In addition to the normal eevee evolutions are the following:
 
-### Spectreon
+### **Spectreon**
 Evolution Method: Level up with 160+ friendship in (```minecraft:soul_sand_valley```) biome. \
 Type(s): Ghost\
 Abilities:
@@ -219,7 +219,7 @@ Spawn Weight: 1.0 \
 Conditions:
 - Only spawns in Soul Sand Valley (```minecraft:soul_sand_valley```).
 
-### Wyveon
+### **Wyveon**
 Evolution Method: Level up with 160+ friendships in The End. \
 Type(s): Dragon \
 Abilities:
@@ -299,7 +299,7 @@ Conditions:
 - Spawns in Peak biomes (```#cobblemon:is_peak```).
 - Does NOT spawn in Snowy biomes (```#cobblemon:is_snowy```).
 
-### Automeon
+### **Automeon**
 Evolution Method: Interact with a Redstone Block while holding a Lever. \
 Type(s): Steel \
 Abilities:
@@ -378,7 +378,7 @@ Conditions:
 - Spawns in the overworld (```#cobblemon:is_overworld"```),
 - Needs Iron blocks or redstone torches nearby
 
-### Acideon
+### **Acideon**
 Evolution Method: Level up with Muk in the party at level 24 or higher. \
 Type(s): Poison \
 Abilities:
@@ -466,7 +466,7 @@ Conditions:
 - Must be able to see the sky.
 - Only spawns in Swamp biomes (```#cobblemon:is_swamp```).
 
-### Champeon
+### **Champeon**
 Evolution Method: Level up while holding a Focus Band at level 36 or higher. \
 Type(s): Ground \
 Abilities:
@@ -546,7 +546,7 @@ Conditions:
 - Must be able to see the sky.
 - Only spawns in (```minecraft:windswept_savanna```).
 
-### Hiveon
+### **Hiveon**
 Evolution Method: Level up with Beedrill in the party while holding a Beehive. \
 Type(s): Bug \
 Abilities:
@@ -624,7 +624,7 @@ Conditions:
 - Only spawns in the overworld (```#cobblemon:is_overworld```).
 - Needs a Beehive or Bee Nest nearby
 
-### Minereon
+### **Minereon**
 Evolution Method: Level up in Dripstone Caves while holding an Iron Pickaxe. \
 Type(s): Ground \
 Abilities:
@@ -701,7 +701,7 @@ Conditions:
 - Only spawns in the overworld (```#cobblemon:is_overworld```).
 - Does NOT spawn in Abyss biomes (```#cobblemon:is_abyss```).
 
-### Aereon
+### **Aereon**
 Evolution Method: Level up at level 30 or higher in Windswept Hills with a Flying-type move. \
 Type(s): Ground \
 Abilities:
@@ -777,7 +777,7 @@ Conditions:
 - Must be able to see the sky.
 - Only spawns in these biomes (```minecraft:meadow", "minecraft:windswept_hills```).
 
-### Eeveeon
+### **Eeveeon**
 Evolution Method: Level up with 160+ friendship while knowing Last Resort. \
 Type(s): Ground \
 Abilities:
@@ -853,7 +853,7 @@ Conditions:
 - Must be able to see the sky.
 - Only spawns in the overworld (```#cobblemon:is_overworld```).
 
-### Dungeon
+### **Dungeon**
 Evolution Method: Level up in Deep Dark while holding a Lantern. \
 Type(s): Ground \
 Abilities:
@@ -935,7 +935,7 @@ Spawn Weight: 8.0 \
 Conditions:
 - Spawns in Abyss biomes (```#cobblemon:is_abyss```).
 
-### Evereon
+### **Evereon**
 Evolution Method: Defeat Vaporeon, Flareon, and Jolteon.
 - Does not naturally spawn.
 Type(s): Normal \
@@ -1496,7 +1496,7 @@ Moves:
       ]
 ```
 
-### Sereneon
+### **Sereneon**
 Evolution Method: Level up with 160+ friendship at level 30 or higher. \
 Type(s): Normal \
 Abilities:
@@ -1678,7 +1678,7 @@ Spawn Weight: 1.0 \
 Conditions:
 Biomes: Cave Biomes (```#cobblemon:is_grassland```)
 
-### Drakeon
+### **Drakeon**
 Evolution Method: Interact with a Dawn Stone. \
 Type(s): Dragon \
 Abilities:
@@ -1867,7 +1867,7 @@ Conditions:
 - Must be able to see the sky.
 - Spawns in Spooky biomes (```#cobblemon:is_magical```).
 
-### Silkeon
+### **Silkeon**
 Evolution Method: Trade while holding Silver Powder. \
 Type(s): Bug \
 Abilities:
@@ -2559,7 +2559,7 @@ Spawn Weight: 1.0 \
 Conditions:
 Biomes: Cave Biomes (```#cobblemon:is_cave```)
 
-### Soareon
+### **Soareon**
 Evolution Method: Level up in a peak biome. \
 Type(s): Flying \
 Abilities:
@@ -2705,7 +2705,7 @@ Spawn Weight: 1.0 \
 Conditions:
 Biomes: Cave Biomes (```#cobblemon:is_peak```)
 
-### Terreon
+### **Terreon**
 Evolution Method: Level up while holding (```cobblemon:soft_sand```). \
 Type(s): Ground \
 Abilities:
@@ -2893,7 +2893,7 @@ Spawn Weight: 1.0 \
 Conditions:
 Biomes: Cave Biomes (```#cobblemon:is_peak```)
 
-### Toxeon
+### **Toxeon**
 Evolution Method: Level up while holding (```cobblemon:black_sludge```). \
 Type(s): Poison \
 Abilities:
@@ -3090,7 +3090,7 @@ Spawn Weight: 1.0 \
 Conditions:
 Biomes: Cave Biomes (```#cobblemon:is_mushroom```)
 
-### Rowdeon
+### **Rowdeon**
 Evolution Method: Minimum lvl of 30 while at 160 friendship. \
 Type(s): Fighting \
 Abilities:
