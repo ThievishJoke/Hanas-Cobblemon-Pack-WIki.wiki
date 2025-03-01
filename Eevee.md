@@ -4,14 +4,25 @@
 
 ### Eevee Mountain
 Type: Fighting \
-Abilities: Run Away, Cute Charm, Hidden: Rattled \
+Abilities: \
+```
+"abilities": [
+	"runaway",
+	"cutecharm",
+	"h:rattled"
+]
+```
 Base Stats: \
-HP: 60 \
-Attack: 55 \
-Defense: 65 \
-Special Attack: 40 \
-Special Defense: 55 \
-Speed: 55 \
+```
+"baseStats": {
+	"hp": 60,
+	"attack": 55,
+        "defence": 65,
+	"special_attack": 40,
+	"special_defence": 55,
+	"speed": 55
+}
+```
 Catch Rate: 45 \
 Gender Ratio: 87.5% Male / 12.5% Female \
 Shoulder Mountable: Yes \
@@ -22,7 +33,67 @@ Experience Group: Medium Fast \
 Egg Cycles: 35 \
 Egg Group: Field
 
-Move Set: Tackle, Quick Attack, Double Kick, Baton Pass, Shadow Claw, Hyper Voice, and many more through leveling, TMs, and tutors. \
+Moves:
+```
+"moves": [
+	"1:growl",
+	"1:tackle",
+	"3:tailwhip",
+	"6:quickattack",
+	"10:doublekick",
+	"14:sandattack",
+	"17:bite",
+	"21:swift",
+	"24:takedown",
+	"28:doubleedge",
+	"30:copycat",
+	"31:helpinghand",
+	"34:batonpass",
+	"tm:dig",
+        "tm:facade",
+	"tm:headbutt",
+	"tm:helpinghand",
+	"tm:irontail",
+	"tm:payday",
+	"tm:protect",
+	"tm:reflect",
+	"tm:rest",
+	"tm:shadowball",
+	"tm:shadowclaw",
+	"tm:substitute",
+	"tm:toxic",
+        "tm:hypervoice",
+        "tm:bulkup",
+	"tm:batonpass",
+	"tm:rocksmash",
+	"tm:raindance",
+	"tm:endure",
+	"tm:bodyslam",
+	"tutor:bite",
+	"tutor:dig",
+	"tutor:doubleedge",
+	"tutor:doublekick",
+	"tutor:facade",
+	"tutor:growl",
+	"tutor:headbutt",
+	"tutor:helpinghand",
+	"tutor:irontail",
+	"tutor:payday",
+	"tutor:protect",
+        "tutor:quickattack",
+        "tutor:reflect",
+	"tutor:rest",
+	"tutor:sandattack",
+        "tutor:shadowball",
+	"tutor:shadowclaw",
+	"tutor:substitute",
+	"tutor:swift",
+	"tutor:tackle",
+	"tutor:tailwhip"
+	"tutor:takedown",
+	"tutor:toxic"
+]
+```
 \
 Rarity: Common \
 Level Range: 5-32 \
@@ -43,6 +114,87 @@ In addition to the normal eevee evolutions are the following:
 
 ### Spectreon
 Evolution Method: Level up with 160+ friendship in (```minecraft:soul_sand_valley```) biome. \
+Type(s): Ghost\
+Abilities:
+```
+"abilities": [
+        "prankster",
+	"insomnia",
+        "h:perishbody"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 75,
+        "attack": 55,
+        "defence": 60,
+        "special_attack": 130,
+        "special_defence": 105,
+        "speed": 110
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 2,
+    "special_defence": 0,
+    "speed": 1
+  }
+```
+Moves:
+```
+"moves": [
+        "1:bite",
+        "1:growl",
+        "1:faketears",
+        "1:smokescreen",
+        "1:helpinghand",
+        "1:sandattack",
+        "5:hex",
+        "8:hypnosis",
+        "12:shadowball",
+        "14:bittermalice",
+        "17:nightshade",
+        "18:nastyplot",
+        "22:phantomforce",
+        "26:destinybond",
+        "30:confusion",
+        "34:dreameater",
+        "37:allyswitch",
+        "40:amnesia",
+        "43:worryseed",
+        "50:nightmare",
+        "54:thief",
+        "57:energyball",
+        "60:willowisp",
+        "67:frostbreath",
+        "73:quash",
+        "76:torment",
+        "80:doubleteam",
+        "tm:rest",
+        "tm:calmmind",
+        "tm:charm",
+        "tm:confuseray",
+        "tm:drainingkiss",
+        "tm:grassknot",
+        "tm:leechseed",
+        "tm:imprison",
+        "tm:magicroom",
+        "tm:lightscreen",
+        "tm:protect",
+        "tm:skillswap",
+        "tm:snore",
+        "tm:storedpower",
+        "tm:swagger",
+        "tm:terablast",
+        "tm:zenheadbutt",
+        "tm:poltergeist"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -59,6 +211,76 @@ Conditions:
 
 ### Wyveon
 Evolution Method: Level up with 160+ friendships in The End. \
+Type(s): Dragon \
+Abilities:
+```
+"abilities": [
+        "rivalry",
+	"overcoat",
+        "h:rockhead"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 85,
+        "attack": 100,
+        "defence": 90,
+        "special_attack": 110,
+        "special_defence": 75,
+        "speed": 95
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:scratch",
+        "1:takedown",
+        "1:tailwhip",
+        "1:leer",
+        "1:falseswipe",
+        "5:assurance",
+        "8:dragonclaw",
+        "12:metalclaw",
+        "14:aerialace",
+        "17:bellydrum",
+        "18:dragonbreath",
+        "22:blizzard",
+        "24:headcharge",
+        "26:flareblitz",
+        "30:outrage",
+        "34:thunderbolt",
+        "37:steelbeam",
+        "37:acidarmor",
+        "40:shadowclaw",
+        "43:stealthrock",
+        "50:irontail",
+        "54:metalclaw",
+        "57:substitute",
+        "60:snarl",
+        "67:dragondance",
+        "73:dragonhammer",
+        "76:dualchop",
+        "80:dracometeor",
+        "tm:rest",
+        "tm:sleeptalk",
+        "tm:agility",
+        "tm:skyattack",
+        "tm:bravebird",
+        "tm:wavecrash"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -69,6 +291,75 @@ Conditions:
 
 ### Automeon
 Evolution Method: Interact with a Redstone Block while holding a Lever. \
+Type(s): Steel \
+Abilities:
+```
+"abilities": [
+        "battlearmor",
+	"clearbody",
+        "h:analytic"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 85,
+        "attack": 100,
+        "defence": 130,
+        "special_attack": 70,
+        "special_defence": 85,
+        "speed": 110
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:chargebeam",
+        "1:gearup",
+        "1:tailwhip",
+        "1:tackle",
+        "1:thundershock",
+        "5:metalsound",
+        "8:charge",
+        "12:chargebeam",
+        "14:autonomize",
+        "17:discharge",
+        "18:geargrind",
+        "22:lockon",
+        "24:stomp",
+        "26:irondefense",
+        "30:heavyslam",
+        "34:zapcannon",
+        "37:selfdestruct",
+        "37:ironhead",
+        "40:stealthrock",
+        "43:thunderwave",
+        "50:steelroller",
+        "54:metalclaw",
+        "57:meteormash",
+        "60:magnetrise",
+        "67:swordsdance",
+        "73:bulletpunch",
+        "76:gyroball",
+        "80:honeclaws",
+        "tm:shiftgear",
+        "tm:trickroom",
+        "tm:recover",
+        "tm:explosion",
+        "tm:smartstrike"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -79,6 +370,85 @@ Conditions:
 
 ### Acideon
 Evolution Method: Level up with Muk in the party at level 24 or higher. \
+Type(s): Poison \
+Abilities:
+```
+"abilities": [
+        "poisonpoint",
+	"liquidooze",
+        "h:corrosion"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 95,
+        "attack": 65,
+        "defence": 80,
+        "special_attack": 105,
+        "special_defence": 85,
+        "speed": 70
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 1,
+    "special_attack": 2,
+    "special_defence": 0,
+    "speed": 0
+  }
+```
+Moves:
+```
+"moves": [
+        "1:bite",
+        "1:growl",
+        "1:faketears",
+        "1:smokescreen",
+        "1:helpinghand",
+        "1:sandattack",
+        "1:harden",
+        "4:poisonsting",
+        "7:knockoff",
+        "9:screech",
+        "12:acid",
+        "15:crunch",
+        "19:acidspray",
+        "23:poisongas",
+        "27:clearsmog",
+        "29:painsplit",
+        "32:metalclaw",
+        "34:toxic",
+        "38:sludgebomb",
+        "42:gunkshot",
+        "46:minimize",
+        "50:acidarmor",
+        "53:poisontail",
+        "58:yawn",
+        "60:crosspoison",
+        "tm:rest",
+        "tm:calmmind",
+        "tm:charm",
+        "tm:confuseray",
+        "tm:venoshock",
+        "tm:doubleteam",
+        "tm:leechseed",
+        "tm:imprison",
+        "tm:toxicspikes",
+        "tm:hyperbeam",
+        "tm:protect",
+        "tm:payback",
+        "tm:brutalstrength",
+        "tm:storedpower",
+        "tm:poisonjab",
+        "tm:terablast",
+        "tm:shadowball",
+        "tm:trickroom"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -88,6 +458,77 @@ Conditions:
 
 ### Champeon
 Evolution Method: Level up while holding a Focus Band at level 36 or higher. \
+Type(s): Ground \
+Abilities:
+```
+"abilities": [
+        "furcoat",
+	"defiant",
+        "h:scrappy"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 85,
+        "attack": 130,
+        "defence": 80,
+        "special_attack": 65,
+        "special_defence": 75,
+        "speed": 85
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 3,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  }
+```
+Moves:
+```
+"moves": [
+        "1:assurance",
+        "1:growl",
+        "1:tailwhip",
+        "1:helpinghand",
+        "1:sandattack",
+        "1:firepunch",
+        "1:icepunch",
+        "1:thunderpunch",
+        "5:vacuumwave",
+        "8:machpunch",
+        "12:quickguard",
+        "14:agility",
+        "17:drainpunch",
+        "18:bulletpunch",
+        "22:protect",
+        "26:counter",
+        "30:feint",
+        "34:pursuit",
+        "37:megapunch",
+        "40:skyuppercut",
+        "43:frustration",
+        "50:round",
+        "54:fling",
+        "57:stoneedge",
+        "60:brickbreak",
+        "67:closecombat",
+        "73:bulkup",
+        "76:torment",
+        "80:detect",
+        "tm:bodypress",
+        "tm:irondefense",
+        "tm:substitute",
+        "tm:firepunch",
+        "tm:icepunch",
+        "tm:thunderpunch"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -97,6 +538,74 @@ Conditions:
 
 ### Hiveon
 Evolution Method: Level up with Beedrill in the party while holding a Beehive. \
+Type(s): Bug \
+Abilities:
+```
+"abilities": [
+        "compoundeyes",
+	"swarm",
+        "h:pressure"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 75,
+        "attack": 115,
+        "defence": 100,
+        "special_attack": 70,
+        "special_defence": 85,
+        "speed": 110
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:bugbite",
+        "1:growl",
+        "1:tailwhip",
+        "1:tackle",
+        "1:absorb",
+        "5:stringshot",
+        "8:poisonsting",
+        "13:furyattack",
+        "16:laserfocus",
+        "17:quiverdance",
+        "20:spikes",
+        "23:assurance",
+        "24:stickyweb",
+        "27:pinmissile",
+        "30:uturn",
+        "33:strugglebug",
+        "37:firstimpression",
+        "39:pounce",
+        "41:leechlife",
+        "43:bugbuzz",
+        "50:fellstinger",
+        "54:venoshock",
+        "57:protect",
+        "60:gigadrain",
+        "67:swordsdance",
+        "73:facade",
+        "76:falseswipe",
+        "80:megahorn",
+        "tm:sludgebomb",
+        "tm:earthquake",
+        "tm:earthpower",
+        "tm:airslash"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 15.0 \
@@ -107,6 +616,73 @@ Conditions:
 
 ### Minereon
 Evolution Method: Level up in Dripstone Caves while holding an Iron Pickaxe. \
+Type(s): Ground \
+Abilities:
+```
+"abilities": [
+        "arenatrap",
+        "owntempo",
+        "h:moldbreaker"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 75,
+        "attack": 115,
+        "defence": 100,
+        "special_attack": 70,
+        "special_defence": 75,
+        "speed": 60
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:scratch",
+        "1:growl",
+        "1:tailwhip",
+        "1:tackle",
+        "1:sandattack",
+        "5:sandtomb",
+        "8:sandstorm",
+        "12:mudslap",
+        "14:suckerpunch",
+        "17:dig",
+        "22:bulldoze",
+        "24:ancientpower",
+        "26:earthpower",
+        "30:mudshot",
+        "34:rockblast",
+        "37:sludgebomb",
+        "37:substitute",
+        "40:gigaimpact",
+        "43:metalclaw",
+        "50:rocktomb",
+        "54:rockslide",
+        "57:bonerush",
+        "60:bonemerang",
+        "67:stoneedge",
+        "73:stompingtantrum",
+        "76:earthquake",
+        "80:fissure",
+        "tm:recover",
+        "tm:explosion",
+        "tm:stealthrock",
+        "tm:imprison"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -117,6 +693,73 @@ Conditions:
 
 ### Aereon
 Evolution Method: Level up at level 30 or higher in Windswept Hills with a Flying-type move. \
+Type(s): Ground \
+Abilities:
+```
+"abilities": [
+        "arenatrap",
+        "owntempo",
+        "h:moldbreaker"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 75,
+        "attack": 115,
+        "defence": 100,
+        "special_attack": 70,
+        "special_defence": 75,
+        "speed": 60
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:scratch",
+        "1:growl",
+        "1:tailwhip",
+        "1:tackle",
+        "1:sandattack",
+        "5:sandtomb",
+        "8:sandstorm",
+        "12:mudslap",
+        "14:suckerpunch",
+        "17:dig",
+        "22:bulldoze",
+        "24:ancientpower",
+        "26:earthpower",
+        "30:mudshot",
+        "34:rockblast",
+        "37:sludgebomb",
+        "37:substitute",
+        "40:gigaimpact",
+        "43:metalclaw",
+        "50:rocktomb",
+        "54:rockslide",
+        "57:bonerush",
+        "60:bonemerang",
+        "67:stoneedge",
+        "73:stompingtantrum",
+        "76:earthquake",
+        "80:fissure",
+        "tm:recover",
+        "tm:explosion",
+        "tm:stealthrock",
+        "tm:imprison"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
@@ -126,6 +769,73 @@ Conditions:
 
 ### Eeveeon
 Evolution Method: Level up with 160+ friendship while knowing Last Resort. \
+Type(s): Ground \
+Abilities:
+```
+"abilities": [
+        "arenatrap",
+        "owntempo",
+        "h:moldbreaker"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 75,
+        "attack": 115,
+        "defence": 100,
+        "special_attack": 70,
+        "special_defence": 75,
+        "speed": 60
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:scratch",
+        "1:growl",
+        "1:tailwhip",
+        "1:tackle",
+        "1:sandattack",
+        "5:sandtomb",
+        "8:sandstorm",
+        "12:mudslap",
+        "14:suckerpunch",
+        "17:dig",
+        "22:bulldoze",
+        "24:ancientpower",
+        "26:earthpower",
+        "30:mudshot",
+        "34:rockblast",
+        "37:sludgebomb",
+        "37:substitute",
+        "40:gigaimpact",
+        "43:metalclaw",
+        "50:rocktomb",
+        "54:rockslide",
+        "57:bonerush",
+        "60:bonemerang",
+        "67:stoneedge",
+        "73:stompingtantrum",
+        "76:earthquake",
+        "80:fissure",
+        "tm:recover",
+        "tm:explosion",
+        "tm:stealthrock",
+        "tm:imprison"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 15.0 \
@@ -135,6 +845,73 @@ Conditions:
 
 ### Dungeon
 Evolution Method: Level up in Deep Dark while holding a Lantern. \
+Type(s): Ground \
+Abilities:
+```
+"abilities": [
+        "arenatrap",
+        "owntempo",
+        "h:moldbreaker"
+    ]
+```
+Base Stats:
+```
+"baseStats": {
+        "hp": 75,
+        "attack": 115,
+        "defence": 100,
+        "special_attack": 70,
+        "special_defence": 75,
+        "speed": 60
+    }
+```
+EvYield:
+```
+"evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  }
+```
+Moves:
+```
+"moves": [
+        "1:scratch",
+        "1:growl",
+        "1:tailwhip",
+        "1:tackle",
+        "1:sandattack",
+        "5:sandtomb",
+        "8:sandstorm",
+        "12:mudslap",
+        "14:suckerpunch",
+        "17:dig",
+        "22:bulldoze",
+        "24:ancientpower",
+        "26:earthpower",
+        "30:mudshot",
+        "34:rockblast",
+        "37:sludgebomb",
+        "37:substitute",
+        "40:gigaimpact",
+        "43:metalclaw",
+        "50:rocktomb",
+        "54:rockslide",
+        "57:bonerush",
+        "60:bonemerang",
+        "67:stoneedge",
+        "73:stompingtantrum",
+        "76:earthquake",
+        "80:fissure",
+        "tm:recover",
+        "tm:explosion",
+        "tm:stealthrock",
+        "tm:imprison"
+      ]
+```
 Rarity: Ultra-Rare \
 Level Range: 18-40 \
 Spawn Weight: 8.0 \
