@@ -438,7 +438,7 @@ Base Stats
     "special_attack": 100,
     "special_defence": 60,
     "speed": 115
-  },
+  }
 ```
 
 EvYield
