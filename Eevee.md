@@ -701,7 +701,7 @@ Conditions:
 - Does NOT spawn in Abyss biomes (```#cobblemon:is_abyss```).
 
 ### **Aereon**
-Evolution Method: Level up at level 30 or higher in Windswept Hills with a Flying-type move. \
+Evolution Method: Level up at level 30 or higher in Windswept Hills while holding a windcharge. \
 Type(s): Ground \
 Abilities:
 ```
